@@ -52,7 +52,13 @@ Base.metadata.create_all(bind=engine)
 # Frontend Connection
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://ad-craft-ai-self.vercel.app",
+        "https://ad-craft-ai-git-main-siddharth2606.vercel.app",
+    ],
+    # Allow Vercel preview deployments as well as the production domain.
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
