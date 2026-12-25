@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Database
+advertising.db
+*.db
+
+# Generated files
+generated_videos/
+voices/
+*.wav
+
+# Temporary files
+*.tmp
